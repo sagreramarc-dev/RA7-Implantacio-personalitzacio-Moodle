@@ -307,6 +307,9 @@ sudo -u www-data php /var/www/moodle/admin/cli/purge_caches.php
 ![Professor: peu](captures/18-professor-peu.png)
 *Com a professor: el tauler «El meu Aurora» i el peu amb el nom i l'adreça del centre.*
 
+![Alumne](captures/21-alumne.png)
+*Com a alumne (alumne.aurora, iniciant la sessió amb el seu usuari): el tauler «El meu Aurora» amb el tema i el curs de prova.*
+
 ### Taula de personalitzacions
 
 | Què | Per què | Fitxers | Com ho he comprovat |
