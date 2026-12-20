@@ -1,0 +1,10 @@
+# Conté contrasenyes: no es puja mai
+.env
+scripts/.env
+
+# Claus SSH
+*.pem
+*.key
+
+# Fitxers temporals del navegador de proves
+.playwright-mcp/
