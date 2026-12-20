@@ -1,0 +1,80 @@
+// Estils propis del tema Aurora (s'afegeixen després dels de Boost).
+
+// 1. Barra de navegació superior amb el color corporatiu i text blanc
+.navbar.fixed-top {
+    background-color: $aurora-primari !important;
+    border-bottom: 4px solid $aurora-accent;
+
+    .navbar-brand,
+    .nav-link,
+    .primary-navigation .nav-link,
+    .usermenu .dropdown-toggle,
+    .mds-nav-pill,
+    .mds-nav-pill__label,
+    .mds-switch-label,
+    .btn,
+    .icon {
+        color: #fff !important;
+    }
+
+    .mds-nav-pill--selected {
+        background-color: $aurora-accent !important;
+    }
+}
+
+// 2. Pàgina d'inici de sessió: targeta amb vora taronja i ombra
+#page-login-index .login-container {
+    border-top: 6px solid $aurora-accent;
+    box-shadow: 0 1rem 2.5rem rgba($aurora-fosc, .25);
+}
+
+// 3. Botons principals arrodonits i amb efecte en passar-hi per sobre
+.btn-primary {
+    border-radius: 2rem;
+    font-weight: 600;
+    transition: transform .15s ease, box-shadow .15s ease;
+
+    &:hover,
+    &:focus {
+        transform: translateY(-1px);
+        box-shadow: 0 .35rem .8rem rgba($aurora-fosc, .3);
+    }
+}
+
+// 4. Targetes de curs (Els meus cursos) amb vora del color del centre
+.dashboard-card,
+.coursebox {
+    border-top: 4px solid $aurora-primari;
+    transition: box-shadow .2s ease;
+
+    &:hover {
+        box-shadow: 0 .5rem 1.25rem rgba($aurora-fosc, .2);
+    }
+}
+
+// 5. Peu de pàgina propi (templates/theme_boost/footer.mustache)
+.aurora-peu {
+    background-color: $aurora-fosc;
+    color: #fff;
+    padding: 1.5rem 1rem;
+    margin-top: 2rem;
+    text-align: center;
+    border-top: 4px solid $aurora-accent;
+
+    .aurora-peu-logo {
+        display: inline-block;
+        width: 48px;
+        height: 48px;
+        margin-bottom: .5rem;
+        background: url([[pix:theme_aurora|logo]]) no-repeat center / contain;
+    }
+
+    .aurora-peu-nom {
+        font-weight: 700;
+        font-size: 1.1rem;
+    }
+
+    a {
+        color: $aurora-accent;
+    }
+}
